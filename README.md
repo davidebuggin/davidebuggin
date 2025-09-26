@@ -54,10 +54,9 @@ I transform high-level requirements into working software, write thorough tests,
 
 ---
 
-## 📫 Contact
-- Email: davide.buggin@gmail.com   
-- [LinkedIn](www.linkedin.com/in/davidebuggin)  
-- [Portfolio](your-portfolio-link)  
+## 📬 Contact  
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davidebuggin)  [![X](https://img.shields.io/badge/X-%23000000.svg?&logo=x&logoColor=white)](https://x.com/davidebuggin_) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?&logo=instagram&logoColor=white)](https://www.instagram.com/davidebuggin/)  [![Email](https://img.shields.io/badge/Email-%23D14836.svg?&logo=gmail&logoColor=white)](mailto:davide.buggin@gmail.com)
 
 ---
 
@@ -66,5 +65,4 @@ I transform high-level requirements into working software, write thorough tests,
 - Violin competition finalist 🎻  
 - Always curious and ready to learn new technologies 🔍  
 
-![Programming GIF](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExczY0Z2loNWMwZ3B6eGwza2w1NnZ2YTJ1Zm81Y2RyejBzbXIwaWUxcSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GghGKaZ8JeHJx0apQC/giphy.gif)
 
